@@ -1,0 +1,117 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+@layer base {
+  :root {
+    /* Light Mode - Burgundy Dominant */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 13%;        /* #231F20 - Almost black */
+    --card: 0 0% 100%;
+    --card-foreground: 0 0% 13%;
+    --popover: 0 0% 100%;
+    --popover-foreground: 0 0% 13%;
+    --primary: 349 71% 36%;        /* #A31E31 - Burgundy */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 13%;         /* #231F20 - Black */
+    --secondary-foreground: 0 0% 100%;
+    --accent: 349 71% 36%;         /* #A31E31 - Burgundy accent */
+    --accent-foreground: 0 0% 100%;
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 45%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 349 71% 36% / 0.2;
+    --input: 349 71% 36% / 0.1;
+    --ring: 349 71% 36%;
+    --radius: 1rem;
+  }
+
+  .dark {
+    /* Dark Mode - Burgundy Dominant */
+    --background: 0 0% 8%;         /* Very dark background */
+    --foreground: 0 0% 98%;        /* Light text */
+    --card: 0 0% 12%;             /* Dark cards */
+    --card-foreground: 0 0% 98%;
+    --popover: 0 0% 12%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 349 71% 46%;        /* Slightly brighter burgundy for dark mode */
+    --primary-foreground: 0 0% 100%;
+    --secondary: 0 0% 20%;         /* Dark gray secondary */
+    --secondary-foreground: 0 0% 98%;
+    --accent: 349 71% 46%;         /* Burgundy accent */
+    --accent-foreground: 0 0% 100%;
+    --muted: 0 0% 20%;
+    --muted-foreground: 0 0% 70%;
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+    --border: 349 71% 46% / 0.3;   /* Burgundy borders */
+    --input: 349 71% 46% / 0.1;    /* Burgundy input focus */
+    --ring: 349 71% 46%;           /* Burgundy ring */
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* Custom gradients */
+.burgundy-gradient {
+  background: linear-gradient(135deg, #A31E31 0%, #8a1a29 100%);
+}
+
+.black-burgundy-gradient {
+  background: linear-gradient(135deg, #231F20 0%, #A31E31 100%);
+}
+
+.burgundy-black-gradient {
+  background: linear-gradient(135deg, #A31E31 0%, #231F20 100%);
+}
+
+.dark-gradient {
+  background: linear-gradient(135deg, #1a0f10 0%, #0f0a0b 100%);
+}
+
+.gradient-text {
+  background: linear-gradient(135deg, #A31E31 0%, #8a1a29 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.dark .gradient-text {
+  background: linear-gradient(135deg, #A31E31 0%, #d1263e 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* Additional utility classes */
+.bg-burgundy {
+  background-color: #A31E31;
+}
+
+.bg-black {
+  background-color: #231F20;
+}
+
+.text-burgundy {
+  color: #A31E31;
+}
+
+.text-black {
+  color: #231F20;
+}
+
+.border-burgundy {
+  border-color: #A31E31;
+}
+
+.border-black {
+  border-color: #231F20;
+}
