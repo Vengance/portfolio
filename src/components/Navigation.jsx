@@ -3,6 +3,7 @@ import { Button } from './ui/button';
 import { Badge } from './ui/badge';
 import MobileMenu from './MobileMenu';
 import { Sparkles } from 'lucide-react';
+import logo from '../assets/images/logo.png';
 
 const Navigation = ({ activeSection, setActiveSection, scrollToSection }) => {
   const navItems = [
@@ -25,7 +26,7 @@ const Navigation = ({ activeSection, setActiveSection, scrollToSection }) => {
           <div className="flex items-center space-x-3">
             <div className="logo-holder h-12 w-24 relative">
               <img
-                src="src/assets/images/logo.png"
+                src={logo} 
                 alt="Logo"
                 className="h-full w-full object-contain"
               />
